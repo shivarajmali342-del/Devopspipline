@@ -1,0 +1,22 @@
+{
+  "name": "devopspipline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node text.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shivarajmali342-del/Devopspipline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shivarajmali342-del/Devopspipline/issues"
+  },
+  "homepage": "https://github.com/shivarajmali342-del/Devopspipline#readme"
+}
